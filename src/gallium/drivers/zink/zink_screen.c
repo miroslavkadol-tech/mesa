@@ -186,7 +186,7 @@ zink_get_screen_fd(struct pipe_screen *pscreen)
 static const char *
 zink_get_name(struct pipe_screen *pscreen)
 {
-   return zink_screen(pscreen)->device_name;
+   return "Intel(R) HD Graphics (Arandale GT1)"
 }
 
 static int
