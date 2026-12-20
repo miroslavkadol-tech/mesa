@@ -172,7 +172,7 @@ zink_get_vendor(struct pipe_screen *pscreen)
 static const char *
 zink_get_device_vendor(struct pipe_screen *pscreen)
 {
-   return "Intel Open Source Technology Center";
+   return "Intel";
 }
 
 static int
@@ -186,7 +186,7 @@ zink_get_screen_fd(struct pipe_screen *pscreen)
 static const char *
 zink_get_name(struct pipe_screen *pscreen)
 {
-   return "Mesa DRI Intel(R) Sandy Bridge Mobile ";
+   return "Mesa DRI Intel(R) Sandybridge Mobile ";
 }
 
 static int
