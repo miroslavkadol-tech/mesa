@@ -186,7 +186,7 @@ zink_get_screen_fd(struct pipe_screen *pscreen)
 static const char *
 zink_get_name(struct pipe_screen *pscreen)
 {
-   return "Mesa DRI Intel(R) Ironlake Mobile ";
+   return "Mesa DRI Intel(R) Sandy Bridge Mobile ";
 }
 
 static int
@@ -203,7 +203,7 @@ zink_set_driver_strings(struct zink_screen *screen)
    if (written < 0)
       return written;
    assert(written < sizeof(buf));
-   screen->device_name = ralloc_strdup(screen, "Intel(R) HD Graphics");
+   screen->device_name = ralloc_strdup(screen, "Intel(R) HD Graphics 3000");
 
    written = snprintf(buf, sizeof(buf), "Unknown (vendor-id: 0x%04x)", screen->info.props.vendorID);
    if (written < 0)
