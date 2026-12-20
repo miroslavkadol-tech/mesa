@@ -203,7 +203,7 @@ zink_set_driver_strings(struct zink_screen *screen)
    if (written < 0)
       return written;
    assert(written < sizeof(buf));
-   screen->device_name = ralloc_strdup(screen, "Intel(R) HD Graphics 3000");
+   screen->device_name = ralloc_strdup(screen, "Intel(R) HD Graphics 3000 Mobile");
 
    written = snprintf(buf, sizeof(buf), "Unknown (vendor-id: 0x%04x)", screen->info.props.vendorID);
    if (written < 0)
